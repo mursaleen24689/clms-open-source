@@ -153,6 +153,10 @@ See [CHANGELOG.md](CHANGELOG.md) for dated entries, or the
 Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull
 request; it explains the branch, commit and changelog conventions used here.
 
+## Contact
+
+For licensing questions, collaboration, or other project inquiries, email Mursaleen at [mursaleen@neduet.edu.pk](mailto:mursaleen@neduet.edu.pk). Please include the project name in the subject.
+
 ## Licence
 
 Released under the MIT Licence. See [LICENSE](LICENSE).
