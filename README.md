@@ -1,9 +1,6 @@
 # Casual Leave Management System (CLMS)
 
-An offline-first web application for managing casual leave in a university department or any
-office team. Staff apply online, supervisors and the head of department approve, and office
-staff print the official leave form and export monthly reports. The application runs on a
-single computer and is used from other computers on the same network through a browser.
+Leave a department’s paperwork on the local network with CLMS. Staff submit casual leave requests in a browser, supervisors and department heads review them, and office staff print forms and export monthly reports.
 
 This repository is a cleaned, open-source edition. Institution names, personal data and
 credentials have been replaced with example values.
